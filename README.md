@@ -1,16 +1,29 @@
-## Hi there 👋
+# Sup, I'm Cufjok446 🐛
 
-<!--
-**Cufjok446/Cufjok446** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Learning, building, repeating. Graphics programmer.
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- testing
+- developer tooling
+
+### Quick intro
+
+- 🎯 Interested in testing and developer tooling
+- 💬 Ask me about databases
+
+### Beyond code
+
+- Loves blogging and photography
+- Weekends are for side projects and long walks
+
+### Toolbox
+
+- Ruby
+- Scala
+- PHP
+- Python & Django
+- C & Linux
+- JavaScript & Node.js
+
+_That's all for now — have a great day._
